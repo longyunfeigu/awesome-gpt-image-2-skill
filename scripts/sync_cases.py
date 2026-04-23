@@ -1,0 +1,82 @@
+"""Parse awesome-gpt-image-2-prompts README into structured cases."""
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass, field
+from typing import Optional
+
+
+CATEGORY_SLUGS = {
+    "Portrait & Photography Cases": "portrait",
+    "Poster & Illustration Cases": "poster",
+    "Character Design Cases": "character",
+    "UI & Social Media Mockup Cases": "ui",
+    "Comparison & Community Examples": "comparison",
+}
+
+SECTION_RE = re.compile(r"^## (.+?)\s*$", re.MULTILINE)
+CASE_HEADER_RE = re.compile(
+    r"^### Case (\d+): \[(.+?)\]\((.+?)\) \(by \[@(.+?)\]\(.+?\)\)\s*$",
+    re.MULTILINE,
+)
+IMAGE_RE = re.compile(r'src="(\./images/[^"]+)"')
+PROMPT_RE = re.compile(r"\*\*Prompt:\*\*\s*\n+```[a-z]*\n(.*?)\n```", re.DOTALL)
+
+
+@dataclass
+class Case:
+    id: str
+    category: str
+    title: str
+    author: str
+    url: str
+    prompt: str
+    image_path: Optional[str] = None
+    tags: list[str] = field(default_factory=list)
+
+
+def parse_readme(text: str) -> list[Case]:
+    """Parse README text into a list of Case objects, preserving document order."""
+    sections = _split_sections(text)
+    cases: list[Case] = []
+    for category_slug, body in sections:
+        cases.extend(_parse_section_cases(category_slug, body))
+    return cases
+
+
+def _split_sections(text: str) -> list[tuple[str, str]]:
+    """Yield (category_slug, section_body) for sections we care about."""
+    matches = list(SECTION_RE.finditer(text))
+    out: list[tuple[str, str]] = []
+    for i, m in enumerate(matches):
+        heading = m.group(1).strip()
+        if heading not in CATEGORY_SLUGS:
+            continue
+        start = m.end()
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(text)
+        out.append((CATEGORY_SLUGS[heading], text[start:end]))
+    return out
+
+
+def _parse_section_cases(category: str, body: str) -> list[Case]:
+    """Parse all cases within one section body."""
+    headers = list(CASE_HEADER_RE.finditer(body))
+    out: list[Case] = []
+    for i, h in enumerate(headers):
+        case_num, title, url, author = h.group(1), h.group(2), h.group(3), h.group(4)
+        block_end = headers[i + 1].start() if i + 1 < len(headers) else len(body)
+        block = body[h.end():block_end]
+        prompt_match = PROMPT_RE.search(block)
+        if not prompt_match:
+            continue  # Skip cases without a prompt block
+        image_match = IMAGE_RE.search(block)
+        out.append(Case(
+            id=f"{category}-{int(case_num):02d}",
+            category=category,
+            title=title.strip(),
+            author=author,
+            url=url,
+            prompt=prompt_match.group(1).strip(),
+            image_path=image_match.group(1) if image_match else None,
+        ))
+    return out
