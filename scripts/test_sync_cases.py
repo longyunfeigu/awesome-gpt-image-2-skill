@@ -63,3 +63,42 @@ prompt three
 """
     cases = parse_readme(fixture)
     assert [c.id for c in cases] == ["portrait-01", "portrait-01-2", "portrait-01-3"]
+
+
+from sync_cases import render_index_line, render_library_entry
+
+
+def _sample_case():
+    return Case(
+        id="portrait-01",
+        category="portrait",
+        title="Neon Portrait",
+        author="alice",
+        url="https://x.com/alice/status/1",
+        prompt="harsh neon light, 35mm film",
+        image_path="./images/portrait_case1/output.jpg",
+        tags=["neon", "35mm-film", "portrait"],
+    )
+
+
+def test_render_index_line():
+    line = render_index_line(_sample_case())
+    assert line == "- [portrait-01] portrait | neon,35mm-film,portrait | Neon Portrait (@alice)"
+
+
+def test_render_index_line_no_tags():
+    c = _sample_case()
+    c.tags = []
+    line = render_index_line(c)
+    assert "|  |" in line  # empty tag section still renders cleanly
+
+
+def test_render_library_entry():
+    entry = render_library_entry(_sample_case())
+    assert "## [portrait-01] Neon Portrait" in entry
+    assert "- category: portrait" in entry
+    assert "- author: @alice" in entry
+    assert "- source: https://x.com/alice/status/1" in entry
+    assert "- tags: neon, 35mm-film, portrait" in entry
+    assert "- image: ./images/portrait_case1/output.jpg" in entry
+    assert "harsh neon light, 35mm film" in entry

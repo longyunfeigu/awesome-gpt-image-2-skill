@@ -85,3 +85,32 @@ def _parse_section_cases(category: str, body: str) -> list[Case]:
             image_path=image_match.group(1) if image_match else None,
         ))
     return out
+
+
+def render_index_line(case: Case) -> str:
+    tags = ",".join(case.tags)
+    return f"- [{case.id}] {case.category} | {tags} | {case.title} (@{case.author})"
+
+
+def render_library_entry(case: Case) -> str:
+    tag_str = ", ".join(case.tags) if case.tags else "(untagged)"
+    image_line = f"- image: {case.image_path}\n" if case.image_path else ""
+    return (
+        f"## [{case.id}] {case.title}\n"
+        f"- category: {case.category}\n"
+        f"- author: @{case.author}\n"
+        f"- source: {case.url}\n"
+        f"- tags: {tag_str}\n"
+        f"{image_line}"
+        f"\n**Prompt:**\n\n```\n{case.prompt}\n```\n"
+    )
+
+
+def write_outputs(cases: list[Case], references_dir) -> None:
+    from pathlib import Path
+    refs = Path(references_dir)
+    refs.mkdir(parents=True, exist_ok=True)
+    index = "\n".join(render_index_line(c) for c in cases) + "\n"
+    library = "\n".join(render_library_entry(c) for c in cases)
+    (refs / "case-index.md").write_text(index)
+    (refs / "case-library.md").write_text(library)
