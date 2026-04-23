@@ -32,3 +32,34 @@ def test_missing_image_is_none():
     cases = parse_readme(FIXTURE.read_text())
     c = cases[1]  # Minimal Portrait, no image
     assert c.image_path is None
+
+
+def test_duplicate_case_numbers_get_suffixed():
+    fixture = """## Portrait & Photography Cases
+
+### Case 1: [First](https://x.com/a/status/1) (by [@a](https://x.com/a))
+
+**Prompt:**
+
+```
+prompt one
+```
+
+### Case 1: [Duplicate](https://x.com/b/status/2) (by [@b](https://x.com/b))
+
+**Prompt:**
+
+```
+prompt two
+```
+
+### Case 1: [Triple](https://x.com/c/status/3) (by [@c](https://x.com/c))
+
+**Prompt:**
+
+```
+prompt three
+```
+"""
+    cases = parse_readme(fixture)
+    assert [c.id for c in cases] == ["portrait-01", "portrait-01-2", "portrait-01-3"]

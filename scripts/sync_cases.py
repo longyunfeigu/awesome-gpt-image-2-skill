@@ -59,9 +59,10 @@ def _split_sections(text: str) -> list[tuple[str, str]]:
 
 
 def _parse_section_cases(category: str, body: str) -> list[Case]:
-    """Parse all cases within one section body."""
+    """Parse all cases within one section body. Dedupes IDs when upstream has duplicate Case numbers."""
     headers = list(CASE_HEADER_RE.finditer(body))
     out: list[Case] = []
+    seen: dict[str, int] = {}
     for i, h in enumerate(headers):
         case_num, title, url, author = h.group(1), h.group(2), h.group(3), h.group(4)
         block_end = headers[i + 1].start() if i + 1 < len(headers) else len(body)
@@ -69,9 +70,13 @@ def _parse_section_cases(category: str, body: str) -> list[Case]:
         prompt_match = PROMPT_RE.search(block)
         if not prompt_match:
             continue  # Skip cases without a prompt block
+        base_id = f"{category}-{int(case_num):02d}"
+        occurrence = seen.get(base_id, 0) + 1
+        seen[base_id] = occurrence
+        case_id = base_id if occurrence == 1 else f"{base_id}-{occurrence}"
         image_match = IMAGE_RE.search(block)
         out.append(Case(
-            id=f"{category}-{int(case_num):02d}",
+            id=case_id,
             category=category,
             title=title.strip(),
             author=author,
