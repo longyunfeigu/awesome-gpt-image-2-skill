@@ -1,0 +1,76 @@
+# Whitelist for LLM-generated tags. Non-whitelist terms are dropped.
+# Categories are for human organization; the tagger flattens them.
+
+medium:
+  - photo
+  - illustration
+  - 3d-render
+  - anime
+  - comic
+  - pixel
+  - ui-mockup
+
+film_style:
+  - 35mm-film
+  - ccd
+  - polaroid
+  - fujifilm
+  - medium-format
+  - digital
+
+mood:
+  - cinematic
+  - editorial
+  - vintage
+  - minimal
+  - cyberpunk
+  - cute
+  - moody
+  - dreamy
+  - playful
+
+lighting:
+  - harsh-light
+  - soft-light
+  - neon
+  - golden-hour
+  - night
+  - studio
+  - backlit
+  - natural-light
+
+subject:
+  - portrait
+  - city
+  - product
+  - character
+  - food
+  - landscape
+  - object
+  - animal
+
+composition:
+  - close-up
+  - wide
+  - top-down
+  - flat-lay
+  - grid
+  - split-screen
+  - full-body
+  - three-quarter
+
+usage:
+  - xiaohongshu
+  - twitter-share
+  - poster
+  - cover
+  - app-icon
+  - hero-banner
+  - character-sheet
+
+region:
+  - chinese
+  - japanese
+  - korean
+  - western
+  - universal
