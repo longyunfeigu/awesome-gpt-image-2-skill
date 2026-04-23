@@ -144,3 +144,39 @@ def test_tag_case_uses_openai_and_filters(mock_call):
     tag_case(c, vocab)
     assert c.tags == ["neon", "35mm-film", "portrait"]
     mock_call.assert_called_once()
+
+
+from sync_cases import apply_tagger_mode
+
+
+def test_manual_mode_leaves_tags_empty():
+    c = Case(id="x-01", category="c", title="t", author="a", url="u", prompt="p")
+    apply_tagger_mode([c], mode="manual", vocab=set(), existing_tags={})
+    assert c.tags == []
+
+
+@patch("sync_cases._call_openai_for_tags", return_value=["neon"])
+def test_llm_mode_overwrites(mock_call):
+    c = Case(id="x-01", category="c", title="t", author="a", url="u",
+             prompt="p", tags=["old"])
+    apply_tagger_mode([c], mode="llm", vocab={"neon"},
+                      existing_tags={"x-01": ["old"]})
+    assert c.tags == ["neon"]
+
+
+@patch("sync_cases._call_openai_for_tags")
+def test_hybrid_mode_preserves_existing(mock_call):
+    c = Case(id="x-01", category="c", title="t", author="a", url="u", prompt="p")
+    apply_tagger_mode([c], mode="hybrid", vocab={"neon"},
+                      existing_tags={"x-01": ["neon", "portrait"]})
+    assert c.tags == ["neon", "portrait"]
+    mock_call.assert_not_called()  # hybrid skips LLM when tags already exist
+
+
+@patch("sync_cases._call_openai_for_tags", return_value=["neon"])
+def test_hybrid_mode_tags_new_cases(mock_call):
+    c = Case(id="x-02", category="c", title="t", author="a", url="u", prompt="p")
+    apply_tagger_mode([c], mode="hybrid", vocab={"neon"},
+                      existing_tags={"x-01": ["old"]})  # x-02 not in existing
+    assert c.tags == ["neon"]
+    mock_call.assert_called_once()

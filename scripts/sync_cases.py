@@ -172,3 +172,80 @@ def tag_case(case: Case, vocab: set[str]) -> None:
     """Tag a single case in place, filtering against the vocabulary."""
     raw = _call_openai_for_tags(case.prompt, vocab)
     case.tags = filter_tags(raw, vocab)
+
+
+def read_existing_tags(index_path) -> dict[str, list[str]]:
+    """Read an existing case-index.md and return {id: [tags]}. Missing file → {}."""
+    p = Path(index_path)
+    if not p.exists():
+        return {}
+    out: dict[str, list[str]] = {}
+    # Line format: - [id] category | tag1,tag2,... | Title (@author)
+    line_re = re.compile(r"^- \[(?P<id>[^\]]+)\] \S+ \| (?P<tags>[^|]*) \|")
+    for line in p.read_text().splitlines():
+        m = line_re.match(line)
+        if not m:
+            continue
+        tags_str = m.group("tags").strip()
+        tags = [t.strip() for t in tags_str.split(",") if t.strip()] if tags_str else []
+        out[m.group("id")] = tags
+    return out
+
+
+def apply_tagger_mode(
+    cases: list[Case],
+    mode: str,
+    vocab: set[str],
+    existing_tags: dict[str, list[str]],
+) -> None:
+    """Assign tags to each case based on mode."""
+    for c in cases:
+        if mode == "manual":
+            c.tags = existing_tags.get(c.id, [])
+        elif mode == "llm":
+            tag_case(c, vocab)
+        elif mode == "hybrid":
+            prior = existing_tags.get(c.id)
+            if prior:
+                c.tags = prior
+            else:
+                tag_case(c, vocab)
+        else:
+            raise ValueError(f"Unknown tagger mode: {mode}")
+
+
+def main():
+    import argparse
+    import subprocess
+    parser = argparse.ArgumentParser(description="Sync awesome-gpt-image-2-prompts into the skill's references.")
+    parser.add_argument("--source", default=str(Path.home() / "Desktop/git/awesome-gpt-image-2-prompts"),
+                        help="Path to the local git clone of awesome-gpt-image-2-prompts.")
+    parser.add_argument("--tagger", choices=["llm", "manual", "hybrid"], default="hybrid",
+                        help="How to assign tags to cases.")
+    parser.add_argument("--no-pull", action="store_true",
+                        help="Skip 'git pull' on the source repo.")
+    args = parser.parse_args()
+
+    source = Path(args.source)
+    readme = source / "README.md"
+    if not readme.exists():
+        raise SystemExit(f"README not found: {readme}")
+
+    if not args.no_pull:
+        subprocess.run(["git", "-C", str(source), "pull", "--ff-only"], check=False)
+
+    references_dir = Path(__file__).parent.parent / "references"
+    existing_tags = read_existing_tags(references_dir / "case-index.md")
+    vocab = load_vocabulary(VOCAB_FILE)
+
+    cases = parse_readme(readme.read_text())
+    print(f"Parsed {len(cases)} cases from {readme}")
+
+    apply_tagger_mode(cases, args.tagger, vocab, existing_tags)
+
+    write_outputs(cases, references_dir)
+    print(f"Wrote {references_dir}/case-index.md and case-library.md")
+
+
+if __name__ == "__main__":
+    main()
