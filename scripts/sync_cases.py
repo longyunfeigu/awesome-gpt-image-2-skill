@@ -114,3 +114,61 @@ def write_outputs(cases: list[Case], references_dir) -> None:
     library = "\n".join(render_library_entry(c) for c in cases)
     (refs / "case-index.md").write_text(index)
     (refs / "case-library.md").write_text(library)
+
+
+import json
+from pathlib import Path
+
+import yaml
+
+VOCAB_FILE = Path(__file__).parent / "tag-vocabulary.yaml"
+
+
+def load_vocabulary(path) -> set[str]:
+    """Flatten the category->tags YAML into a single set of allowed tags."""
+    data = yaml.safe_load(Path(path).read_text())
+    vocab: set[str] = set()
+    for tags in data.values():
+        vocab.update(tags)
+    return vocab
+
+
+def filter_tags(raw_tags: list[str], vocab: set[str]) -> list[str]:
+    """Normalize (strip, lowercase) and keep only whitelist tags, preserving order, deduped."""
+    seen: set[str] = set()
+    out: list[str] = []
+    for t in raw_tags:
+        norm = t.strip().lower()
+        if norm in vocab and norm not in seen:
+            seen.add(norm)
+            out.append(norm)
+    return out
+
+
+def _call_openai_for_tags(prompt: str, vocab: set[str]) -> list[str]:
+    """Ask OpenAI to pick 3-7 tags from the vocabulary for this prompt. Returns raw list."""
+    from openai import OpenAI
+    client = OpenAI()  # uses OPENAI_API_KEY from env
+    vocab_str = ", ".join(sorted(vocab))
+    sys = (
+        "You tag image-generation prompts with 3-7 style tags chosen ONLY from this "
+        f"whitelist: {vocab_str}. Output strictly as JSON: {{\"tags\": [\"tag1\", ...]}}. "
+        "Tags must be lowercase and exact matches. Do not invent new tags."
+    )
+    resp = client.chat.completions.create(
+        model="gpt-4o-mini",
+        messages=[
+            {"role": "system", "content": sys},
+            {"role": "user", "content": prompt[:2000]},
+        ],
+        response_format={"type": "json_object"},
+        temperature=0.1,
+    )
+    data = json.loads(resp.choices[0].message.content)
+    return data.get("tags", [])
+
+
+def tag_case(case: Case, vocab: set[str]) -> None:
+    """Tag a single case in place, filtering against the vocabulary."""
+    raw = _call_openai_for_tags(case.prompt, vocab)
+    case.tags = filter_tags(raw, vocab)

@@ -102,3 +102,45 @@ def test_render_library_entry():
     assert "- tags: neon, 35mm-film, portrait" in entry
     assert "- image: ./images/portrait_case1/output.jpg" in entry
     assert "harsh neon light, 35mm film" in entry
+
+
+from unittest.mock import patch
+from sync_cases import (
+    load_vocabulary,
+    filter_tags,
+    tag_case,
+    VOCAB_FILE,
+)
+
+
+def test_load_vocabulary_flattens_categories():
+    vocab = load_vocabulary(VOCAB_FILE)
+    assert "neon" in vocab
+    assert "35mm-film" in vocab
+    assert "cinematic" in vocab
+    # Category names themselves should not be in the flat set
+    assert "mood" not in vocab
+    assert "lighting" not in vocab
+
+
+def test_filter_tags_drops_non_whitelist():
+    vocab = {"neon", "35mm-film", "portrait"}
+    raw = ["neon", "gibberish", "35mm-film", "Chinese_Idol"]
+    assert filter_tags(raw, vocab) == ["neon", "35mm-film"]
+
+
+def test_filter_tags_normalizes_case_and_spacing():
+    vocab = {"neon", "35mm-film"}
+    raw = ["  Neon ", "35MM-FILM", "neon"]  # dup + case + whitespace
+    assert filter_tags(raw, vocab) == ["neon", "35mm-film"]
+
+
+@patch("sync_cases._call_openai_for_tags")
+def test_tag_case_uses_openai_and_filters(mock_call):
+    mock_call.return_value = ["neon", "35mm-film", "hallucinated-tag", "portrait"]
+    c = Case(id="x-01", category="portrait", title="t", author="a",
+             url="u", prompt="some prompt")
+    vocab = {"neon", "35mm-film", "portrait"}
+    tag_case(c, vocab)
+    assert c.tags == ["neon", "35mm-film", "portrait"]
+    mock_call.assert_called_once()
