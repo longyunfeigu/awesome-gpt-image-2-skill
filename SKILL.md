@@ -21,6 +21,18 @@ Do NOT use this skill when:
 
 ## Workflow
 
+### Step 0. Auto-check for upstream updates
+
+Before Step 1, run `python scripts/check_updates.py` (1h cache; ~7s live / <50ms cached). Parse its JSON output:
+
+- **All sources `fresh` or `offline`** → continue to Step 1.
+- **Any source `stale`** → run `python scripts/sync_cases.py` to pull new cases. New cases arrive with empty tags.
+- **If `references/case-index.md` now contains any line with empty tags** (format ends with ` |  | `) → ask the user once: "发现 N 条新 case 未打标，要我现在打吗？（几十秒）"
+  - If yes → read each new case's prompt from `references/case-library.md`, pick 3-7 tags per case from `scripts/tag-vocabulary.yaml` (strict whitelist, lowercase), then update both reference files.
+  - If no → continue; untagged cases still surface by title/category but won't match tag queries in Step 3.
+
+Keep Step 0's output terse: one line like `Sources fresh ✓` or `Synced 35 new cases from anilmatcha`. Don't flood the chat.
+
 ### Step 1. Extract intent
 
 From the user's message, extract:
@@ -47,7 +59,7 @@ This is a small (~3-5 KB) scan, not an LLM embedding search.
 
 ### Step 3. Rank candidates by this priority
 
-- **P1 — usage_hint alignment:** lock the `category` first. `小红书/海报` → `poster`; `立绘/人物` → `character`; `App/UI/界面` → `ui`; `头像/写真` → `portrait`; `comparison` is rarely what the user wants — avoid unless explicit.
+- **P1 — usage_hint alignment:** lock the `category` first. `小红书/海报` → `poster`; `立绘/人物/三视图` → `character`; `App/UI/界面` → `ui`; `头像/写真` → `portrait`; `游戏截图/game screenshot` → `game`; `图片编辑/风格迁移/局部修改` → `editing`; `信息图/数据可视化/infographic` → `infographic`; `comparison` is rarely what the user wants — avoid unless explicit.
 - **P2 — style_hint alignment:** if the user gave style words, prefer cases whose tags match (direct or near-synonym).
 - **P3 — subject-class affinity:** prefer cases whose tags or titles describe a similar subject class (city / portrait / product / food).
 - **P4 — language/region affinity:** for Chinese requests, prefer cases with `chinese` region tag or Chinese authors.
@@ -106,4 +118,4 @@ If they say "XX 改成 YY": do a single-change rewrite of the prompt and regener
 ## What this skill never does
 - Ask the user to manually copy-paste the prompt — always call `image_gen` directly.
 - Invent tags outside `scripts/tag-vocabulary.yaml`.
-- Regenerate the case library at runtime — that is handled by `scripts/sync_cases.py`, run out-of-band when upstream updates.
+- Call the OpenAI API for tagging — Claude tags new cases directly (Step 0).
