@@ -1,4 +1,4 @@
-# gpt-image-prompt-lib
+# awesome-gpt-image-2-skill
 
 Codex skill。把社区积累的 gpt-image-2 prompt 案例库变成可检索的 skeleton——用户给一句模糊需求（"广州春天小红书配图"），skill 自动挑最匹配的 case，改写 prompt，直接调用 Codex 内置 `image_gen` 工具出图。
 
