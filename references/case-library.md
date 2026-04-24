@@ -233,6 +233,143 @@ mobile phone photo, old CCD camera aesthetic, harsh flash, grainy, dim messy ind
 根据你对我的认知 给我生成一个“你认识的我”的 图片
 ```
 
+## [portrait-19] Create the most realistic front page design of a vintage newspaper featuring ...
+- category: portrait
+- author: @Naiknelofar788
+- source: https://x.com/Naiknelofar788/status/2047207812800147647?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, editorial, vintage, cinematic, portrait, cover, western
+
+**Prompt:**
+
+```
+Create the most realistic front page design of a vintage newspaper featuring the main character. The layout should be made in the style of a real printed newspaper with a cinematic black-and-white aesthetic.
+The main photo should be prominently placed in the center, framed, like the image in the title of the article. The subject in the photo should remain unchanged and clearly distinguishable in natural light and slightly increased contrast in order to match the spectacular editorial style.
+Create a bold, attention-grabbing headline at the top (create a unique title that matches the spirit of the photo - it can be romantic, mysterious, funny, or dramatic). Add a smaller subtitle under it, which will look like a real newspaper caption.
+Add realistic newspaper elements:
+Columns of small text (in the style of lorem ipsum, but framed like real news)
+At the top is the fictitious name of the publication (for example, The Daily Prompts, AI Times or similar - think creatively, according to the picture)
+Date, issue number and location
+Decorative lines, dividers, and vintage typography
+Small additional articles or captions to the main image
+Optional stamps, doodles, or editorial notes to add personality.
+Style:
+Black and white or slightly faded monochrome paper
+Fine paper texture, grain, and ink defects
+Small shadows and creases that mimic real printed paper
+The aesthetics of a clean but slightly worn vintage newspaper
+Mood: Give the design personality, expressiveness and plot, as if the plot is part of the main article.
+Aspect ratio: 4:5 or 1:1
+High-detail, ultra-realistic hybrid of editorial photography and print design.
+```
+
+## [portrait-20] Magazine Travel Guide Feature Article
+- category: portrait
+- author: @andis13
+- source: https://x.com/andis13/status/2047204384811921764?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, editorial, portrait, city, western
+
+**Prompt:**
+
+```
+Create image of Magazine feature article [travel] guide page, cute, information dense photo book style magazine feature article page. Add all necessary sections, tips, recommendations, information. add photos for any sections and recommendations if you like. Place the attached person at the precise location of [city, country]. Seamlessly blend the attached person as if they are sightseeing. Approach this task with the understanding that this is a critical, information rich page that will significantly influence visitor numbers, text accuracy is important. Fully use the entire [9:16] page. NEGATIVE PROMPT: coordinate texts @swiat_ai @ProfitAII
+```
+
+## [portrait-21] analyze this photo and give me a detailed JSON prompt that recreates it. brea...
+- category: portrait
+- author: @pavellaslov
+- source: https://x.com/pavellaslov/status/2047182214304055339?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, portrait, product, editorial, universal
+
+**Prompt:**
+
+```
+analyze this photo and give me a detailed JSON prompt that recreates it. break down the color grading and every exact color in the photo
+
+(use Opus, not Sonnet. Opus has stronger visual analysis and writes more detailed JSON)
+
+paste that JSON into ChatGPT
+upload your product image and prompt:
+using this JSON as reference, generate a person holding my product
+save that generated photo as your character reference
+
+attach it to every future generation for facial consistency
+
+you now have a consistent UGC model that works across any product
+
+the JSON controls the lighting and color grading. GPT image-2 handles the character. you control the product placement.
+
+the #1 tell on AI photos is flat colors and a grainy look. this method removes both.
+5 minutes to set up. unlimited variations after.
+```
+
+## [portrait-22] CALMING GREEN TEA Film Kit displayed frontally, the open box shows soft sage-...
+- category: portrait
+- author: @ZaraIrahh
+- source: https://x.com/ZaraIrahh/status/2047180061657452601?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, product, studio, minimal, soft-light, western
+
+**Prompt:**
+
+```
+CALMING GREEN TEA Film Kit displayed frontally, the open box shows soft sage-green film pouches and translucent ampoules with matte silver caps, product placed centrally with clear branding CALMING GREEN TEA -- 7 Days to Soothed Skin, pastel green background with botanical graphic accents, three minimal icons (leaf, wave, balance) floating around the product to emphasize benefits, photographic, hyper detailed, ultra realistic, lifelike, 8k, high detail, soft professional lighting.
+```
+
+## [portrait-23] Ultra-realistic product photography of a rich strawberry soft-serve ice cream...
+- category: portrait
+- author: @ZaraIrahh
+- source: https://x.com/ZaraIrahh/status/2047179916161212542?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, product, food, soft-light, natural-light, editorial, western
+
+**Prompt:**
+
+```
+Ultra-realistic product photography of a rich strawberry soft-serve ice cream in a crispy waffle cone, styled with a clean, modern premium aesthetic. The soft serve is a vibrant natural pink, thick and creamy, sculpted into a smooth swirl with a softly curled peak, lightly topped with delicate strawberry dust or tiny fruit specks for a fresh, appetizing look. The cone has a rustic, crunchy texture with slightly uneven edges for an artisanal feel.
+The background is soft beige with natural sunlight casting subtle leaf shadows, creating a calm, organic atmosphere. Include softly blurred greenery in the foreground for depth. The composition is minimal, balanced, and uses negative space effectively, similar to high-end American food brand ads.
+On the left side, include modern English typography in a clean, elegant layout (not vertical).
+Main headline:
+Sweet Strawberry Bliss.
+Supporting line (smaller text):
+Made with real strawberries. Smooth. Creamy. Irresistible.
+Add a small circular badge showing the price:
+$5.80.
+Lighting: soft natural daylight, warm highlights, shallow depth of field, high-end commercial food photography style.
+Mood: fresh, premium, modern, and inviting — aligned with upscale U.S. dessert branding.
+```
+
+## [portrait-24] A hyper-realistic UI/UX mockup displayed on a slim modern laptop placed on a ...
+- category: portrait
+- author: @ZaraIrahh
+- source: https://x.com/ZaraIrahh/status/2047179669011616172?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: ui-mockup, photo, product, soft-light, natural-light, minimal, universal
+
+**Prompt:**
+
+```
+A hyper-realistic UI/UX mockup displayed on a slim modern laptop placed on a minimal wooden desk with soft natural daylight. The screen shows a clean SaaS dashboard with elegant typography, glassmorphism cards, smooth gradients, subtle drop shadows, and neatly spaced components. Visible charts, analytics panels, sidebar navigation, and micro-interactions. Realistic macOS-style window frame, soft reflections on the screen, shallow depth of field, cozy workspace atmosphere, shot in photorealistic product photography style, ultra-detailed.
+```
+
+## [portrait-25] Ultra-realistic cinematic DSLR photograph of an 18-year-old handsome young ma...
+- category: portrait
+- author: @harboriis
+- source: https://x.com/harboriis/status/2047175250761433416?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, portrait, cinematic, natural-light, full-body, western
+
+**Prompt:**
+
+```
+Ultra-realistic cinematic DSLR photograph of an 18-year-old handsome young man with a slim skinny body, lean physique, narrow shoulders and waist, standing confidently in front of a blue 2017 Ford Mustang GT Convertible with a bold red soft top roof, captured from a high-angle aerial perspective exactly like a luxury driveway photoshoot. Keep face 100% identical to reference image with exact facial structure, natural skin texture, realistic pores, authentic expression, no beautification, no facial modification. Same modern textured side-swept quiff hairstyle with heavy natural volume on top, deep side flow, messy yet controlled texture, soft matte finish, visible natural hair strands, softly blended sides.
+
+The subject stands centered near the front bumper of the Mustang GT, hands inside hoodie pockets, relaxed shoulders, straight posture, slight head tilt upward toward camera, confident calm expression, wearing oversized premium black hoodie with realistic cotton texture, natural folds, hanging drawstrings, loose dark washed black denim jeans with soft wrinkles and stacked hems, clean white sneakers with realistic leather texture and sole details, black slim rectangular sunglasses.
+
+Car must be a detailed 2017 Ford Mustang GT Convertible, metallic electric blue paint, glossy reflections on hood, visible Mustang pony grille emblem, aggressive headlights, muscular hood sculpting, aerodynamic front bumper, black alloy wheels, premium red convertible fabric roof, realistic windshield reflections, detailed side mirrors, authentic tire tread, showroom-clean finish
+
+Scene set in an upscale villa driveway with light beige hexagonal stone pavement, curved border with fresh green grass on left side, tropical palm leaves entering frame from top corners, subtle luxury outdoor atmosphere. Soft natural daylight, diffused afternoon lighting, realistic shadows under car and body, soft reflections on paintwork, cinematic premium color grading, natural contrast, shallow depth separation while maintaining environment clarity. Shot on 35mm lens, vertical composition, full body framing, crisp details, hyper-realistic DSLR quality, zero Al look, natural skin rendering, realistic hair strands, fabric texture, stone surface texture, luxury lifestyle mood. stylish text AmanZaid at the bottom-left corner, signature style
+
+Negative Prompt:
+
+face changed, different identity, beautified face, edited face, smooth plastic skin, fake skin glow, wrong hairstyle, short hair, fade haircut, buzzcut, messy deformed hair, female features, muscular body, fat body, broad shoulders, bad anatomy, long neck, short legs, extra fingers, missing fingers, mutated hands, distorted arms, broken posture, crossed eyes, lazy eye, bad sunglasses, blurry face, low resolution, pixelated, noisy image, overexposed, underexposed, harsh shadows, unrealistic reflections, fake car shape, wrong car model, damaged car, extra wheels, warped Mustang logo, incorrect. proportions, bad pavement texture, background artifacts, duplicate objects, watermark, logo errors, text artifacts, cropped feet, cut car, unnatural perspective, CGI render, cartoon style, painting, Al artifacts, oversaturated colors, motion blur, lens distortion 1664x2080-ar 4:5
+```
+
 ## [poster-01] Boston Spring 2026 City Poster
 - category: poster
 - author: @BubbleBrain
@@ -668,32 +805,6 @@ Generate a high-quality vertical science popularization encyclopedia image based
 页面文字与画面融合排版:顶部居中宋体大字“广州·中国”,下方小字“2026/04/20”,再下方小字“LIYUE”,文字采用淡金色或柔和暖白色,与整体光影统一。高品质细节,电影级光影表现,体积光与粒子细节丰富,画面干净无噪点,超高清8K分辨率,商业级海报质感。
 ```
 
-## [poster-43] Backpropagation Diagram Poster
-- category: poster
-- author: @itnavi2022
-- source: https://x.com/itnavi2022/status/2046494262158930154
-- tags: illustration, poster, minimal, universal
-- image: ./images/poster_case43/output.jpg
-
-**Prompt:**
-
-```
-バックプロパゲーションについて詳しく図解して
-```
-
-## [poster-44] Barreleye Fish Anatomy Encyclopedia
-- category: poster
-- author: @itnavi2022
-- source: https://x.com/itnavi2022/status/2046500429786402973
-- tags: illustration, poster, animal, minimal, japanese
-- image: ./images/poster_case44/output.jpg
-
-**Prompt:**
-
-```
-デメニギスの体の構造を解説するカラー図鑑のページ
-```
-
 ## [poster-45] Science Fiction Movie Poster
 - category: poster
 - author: @underwoodxie96
@@ -918,33 +1029,6 @@ Descomposición detallada de una cámara de la marca Sony modelo A7 indicando to
 360 equirectangular image of Istiklal Street, Istanbul in 1900
 ```
 
-## [poster-55] Ultra-Dense Information Design
-- category: poster
-- author: @EchoraContinuum
-- source: https://x.com/EchoraContinuum/status/2046517163826246133
-- tags: illustration, poster, universal, minimal
-- image: ./images/poster_case52/output.jpg
-
-**Prompt:**
-
-```
-Generate somthing super complex and info dense...
-```
-
-## [poster-56] Cute Chinese Expeditionary Force Storyboard
-- category: poster
-- author: @RainHuangapp
-- source: https://x.com/RainHuangapp/status/2046507931907080330
-- tags: illustration, comic, cute, chinese, character
-- image: ./images/poster_case53/output.jpg
-
-**Prompt:**
-
-```
-用可爱的风格讲述中国远征军的历史故事
-用波普风格讲述金刚经
-```
-
 ## [poster-57] Theme Science Encyclopedia Card
 - category: poster
 - author: @alanlovelq
@@ -976,11 +1060,11 @@ Generate somthing super complex and info dense...
 请不要做成普通商业宣传海报。要突出“知识整理 + 模块信息 + 图鉴式展示”的特征。
 ```
 
-## [poster-55-2] Chili Pork Cooking Flowchart
+## [poster-55] Chili Pork Cooking Flowchart
 - category: poster
 - author: @Kurt_Rousey466
 - source: https://x.com/Kurt_Rousey466/status/2046267707881029934
-- tags: illustration, food, chinese, xiaohongshu, cute
+- tags: illustration, poster, universal, minimal
 - image: ./images/poster_case55/output.jpg
 
 **Prompt:**
@@ -989,11 +1073,11 @@ Generate somthing super complex and info dense...
 帮我制作辣椒炒肉这道菜的详细制作流程图,真实风格,适用于小红书图文比例
 ```
 
-## [poster-56-2] Cinematic Infographic Concept Poster
+## [poster-56] Cinematic Infographic Concept Poster
 - category: poster
 - author: @A9Quant
 - source: https://x.com/A9Quant/status/2046228485841334559
-- tags: 3d-render, cinematic, poster, moody
+- tags: illustration, comic, cute, chinese, character
 - image: ./images/poster_case56/output.jpg
 
 **Prompt:**
@@ -1074,6 +1158,214 @@ AI 必须依据【主题】自动决定最合适的:
 自动根据【主题】完成全部视觉决策。
 画面必须具备史诗感、秩序感、控制力、仪式感、商业完成度。
 最大细节密度,超清,电影级,印刷级,高端成片质感。
+```
+
+## [poster-58] A full-body outdoor shot captures a young Caucasian woman, possibly in her la...
+- category: poster
+- author: @AIwithSarah_
+- source: https://x.com/AIwithSarah_/status/2047234995627172229?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, editorial, portrait, full-body, natural-light, city, western
+
+**Prompt:**
+
+```
+A full-body outdoor shot captures a young Caucasian woman, possibly in her late 20s, striding through a city crosswalk. She wears an oversized, matte chocolate-brown leather jacket paired with a free-flowing black skirt and sleek knee-high black boots, conveying a sense of high fashion street style. Her long, dark brown hair is wind-swept, complementing her poised and confident expression as she glances sideways. Behind her, a blurred urban backdrop features a yellow taxi and pedestrians, with buildings displaying varied architectural details in neutral tones. The scene utilizes soft ambient daylight filtering through light cloud cover, producing a muted, overcast lighting effect. The warm, earthy color palette consists of brown, black, and touches of beige. The image, likely from a high-resolution digital camera, presents a wide-angle view that maintains focus throughout, emphasizing a dynamic and fashionable feel.
+```
+
+## [poster-59] A professional product photography shot of a cold sparkling water
+- category: poster
+- author: @meng_dagg695
+- source: https://x.com/meng_dagg695/status/2047227172486824002?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, product, studio, soft-light, western
+
+**Prompt:**
+
+```
+A professional product photography shot of a cold sparkling water
+can placed upright in golden beach sand. The can is silver and teal,
+covered in realistic water droplets condensation, with a pineapple
+illustration and tropical branding. The can is slightly tilted,
+planted in a small mound of fine golden sand with tiny white pebbles
+and small green tropical leaves/grass scattered around the base.
+Background features a bold split composition - bright sky-blue on
+the left and vivid yellow on the right, with a large blurred real
+pineapple placed behind the can on the right side. A blurred tropical
+palm leaf drapes in from the upper left corner, adding depth and
+framing. Macro-level water condensation droplets visible on the
+can surface. Lighting is bright, vibrant, commercial studio lighting
+with clean shadows. Shallow depth of field - can in sharp focus,
+background softly blurred. Mood: summer, tropical, fresh, refreshing.
+Commercial product photography, ultra-detailed, 8K.
+```
+
+## [poster-60] 360 Equirectangular Panorama Image
+- category: poster
+- author: @rs_elwood
+- source: https://x.com/rs_elwood/status/2047192228758692036?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, landscape, wide, japanese
+
+**Prompt:**
+
+```
+360度 equirectangular （正距円筒図法）画像を2:1で生成
+
+Online 360° Panorama Viewer VR
+```
+
+## [poster-61] Soft poetic children's book illustration with watercolor and gouache textures...
+- category: poster
+- author: @dotey
+- source: https://x.com/dotey/status/2047174895293849972?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, minimal, soft-light, dreamy, cute, western
+
+**Prompt:**
+
+```
+Soft poetic children's book illustration with watercolor and gouache textures.Clear gentle daylight with slightly brighter highlights.Muted pastel colors with soft blue and warm tones.Visible brush strokes and paper grain.Minimalist composition with large negative space.Calm, thoughtful, slightly open-ended atmosphere.
+
+Child character (around 12 years old).Subtle visual metaphors like light, shadow, perspective, reflection.Hand-painted picture book style, not cartoon, not anime, not 3D.
+
+Two children in calm conversation,soft connection forming.
+```
+
+## [poster-62] Aspect Ratio: 9:16 Vertical
+- category: poster
+- author: @GeekCatX
+- source: https://x.com/GeekCatX/status/2047220831491858766?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, editorial, cinematic, portrait, natural-light, chinese, cover
+
+**Prompt:**
+
+```
+Aspect Ratio: 9:16 Vertical
+
+【IDENTITY & REALISM (CRITICAL PRIORITY)】
+
+The subject is an adult female whose facial features and bone structure must 100% perfectly match the provided FACE_REF image. Eye spacing, nose bridge, jawline, and cheekbone structure must be exact; no identity drift is allowed. Skin texture must be photorealistic, showing pores and fine details—do not over-smooth or apply an Instagram filter look.
+
+【PHOTOGRAPHY & CINEMATOGRAPHY】
+
+A high-end editorial fashion photograph with a cinematic quality, rivaling covers of Vogue, Harper’s Bazaar, or ELLE.
+
+Lens & Focus: Use an 85mm lens (for medium shot) or 50mm/70mm (for full body) with a shallow depth of field. The subject's eyes must be perfectly sharp.
+
+Lighting: Natural winter daylight supplemented by soft, professional fill light. Gold ornaments and precious stones should have realistic specular highlights without being blown out. Embroidery textures must be incredibly sharp and tactile.
+
+Color Grading: Rich, cinematic colors. The red walls and the attire's main color must be distinct and clean, not muddy. The overall image should feel deep, textured, and expensive.
+
+Composition: A clean magazine cover layout with deliberate negative space at the top or sides for typography. No torn paper or hand-drawn effects.
+
+【SETTING: FORBIDDEN CITY WINTER】
+
+The location is a red-walled long corridor in the Beijing Forbidden City.
+
+Environment: Visible details include vermilion walls, red pillars, intricate carved windows, and painted wooden beams with strong perspective depth. The scene must be clean: no tourists, modern signs, or watermarks.
+
+Weather Condition (Selected Randomly):
+
+[If Snowfall selected]: Fine snowflakes are gently falling.
+
+[If Post-Snow selected]: The air is crisp and clear, with remnant snow on the eaves and steps.
+
+【WARDROBE: MING DYNASTY HEAVY INDUSTRY COUTURE】
+
+The subject wears opulent, multi-layered Ming Dynasty ceremonial Hanfu. The aesthetic is gold-heavy, dense tassels, phoenix crown, large-area woven gold embroidery, complex layering, dignified and luxurious.
+
+Structure: A visible, crisp white standing inner collar provides a clean boundary. Over this is a structured duijin ao (jacket) with wide sleeves, topped by a heavy xiapei/pibo (stole) structure held by a large central yajin ornament.
+
+Fabric & Craft: The main fabric is real zhijin jin (woven gold brocade) with palpable fiber texture. The embroidery is heavy industry—using panjin goldwork, couched gold
+```
+
+## [poster-63] Hangzhou West Lake Travel Poster
+- category: poster
+- author: @BNBOKBt5
+- source: https://x.com/BNBOKBt5/status/2047210189741605082?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: poster, illustration, chinese, landscape
+
+**Prompt:**
+
+```
+帮我生成一个介绍杭州西湖的海报
+```
+
+## [poster-64] Dongfang Bubai Wuxia Character Poster
+- category: poster
+- author: @songguoxiansen
+- source: https://x.com/songguoxiansen/status/2047204566559756707?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: poster, illustration, character, cinematic, chinese
+
+**Prompt:**
+
+```
+图片1：电影角色海报，东方不败红衣饮酒，悬崖落日，武侠意境
+
+图片2：东方不败绣花针如飞，红衣长发立于悬崖，黑木崖夕阳如血
+```
+
+## [poster-65] A Chinese Odyssey 90s Hong Kong Poster
+- category: poster
+- author: @songguoxiansen
+- source: https://x.com/songguoxiansen/status/2047201597697245252?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: poster, vintage, character, chinese
+
+**Prompt:**
+
+```
+图片1：大话西游海报重制为90年代港片风格，至尊宝紫霞城墙拥吻，胶片颗粒
+
+图片2：杜蕾斯吉祥物×猪八戒，八戒害羞脸红遮面，文案取经路上要安全
+```
+
+## [poster-66] Journey to the West Daughter Kingdom Poster
+- category: poster
+- author: @cj858cjsoul
+- source: https://x.com/cj858cjsoul/status/2047103956535697822?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: poster, illustration, character, chinese
+
+**Prompt:**
+
+```
+西游记女儿国诱惑海报，六位艳丽的女儿国大臣在后宫温泉中，迷雾朦胧妖冶，生成图片
+
+4.23早上测试成功
+```
+
+## [poster-67] Royal Tramp Character Poster
+- category: poster
+- author: @caiziboshi
+- source: https://x.com/caiziboshi/status/2047091751731519744?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: poster, illustration, character, chinese
+
+**Prompt:**
+
+```
+生成鹿鼎记海报，展现韦小宝跟老婆XXX，忠于原著的描述，夸大特点，强调女性的美艳和男性的气质
+```
+
+## [poster-68] generate an image of a racing car poster with its spec and pricing
+- category: poster
+- author: @verysmallwoods
+- source: https://x.com/verysmallwoods/status/2047033599229137126?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: poster, product, illustration, universal
+
+**Prompt:**
+
+```
+generate an image of a racing car poster with its spec and pricing
+```
+
+## [poster-69] Charlie Chaplin Product Poster Redesign
+- category: poster
+- author: @chenenpei
+- source: https://x.com/chenenpei/status/2046985783715025135?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: poster, minimal, product, illustration, character, western
+
+**Prompt:**
+
+```
+重新生成一张海报，卓别林拿着商品图里的止痒膏，面露微笑。风格要简约干净。
+
+左边是 GPT-image-2 右边是
 ```
 
 ## [character-01] Anime Snapshot Conversion
@@ -1599,6 +1891,42 @@ Real mobile phone screen recording screenshot feeling, the live broadcast UI is 
 ゲーム開発の技術に関して、工数ベースでどこにパワーかかるかの分析資料といかに量産が大事かについての説明とかのパワポ画も作って
 ```
 
+## [ui-41] based on the generated character help me generate a screenshot of screenshot ...
+- category: ui
+- author: @khaiinit
+- source: https://x.com/khaiinit/status/2047219694130827273?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: ui-mockup, character, anime, japanese
+
+**Prompt:**
+
+```
+based on the generated character help me generate a screenshot of screenshot of an pvp game themed around *zelda: wind breaker*
+```
+
+## [ui-42] Create a landing page using this image as a reference for style and color gra...
+- category: ui
+- author: @D_studioproject
+- source: https://x.com/D_studioproject/status/2047212826264211540?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: ui-mockup, minimal, universal
+
+**Prompt:**
+
+```
+Create a landing page using this image as a reference for style and color grading.
+```
+
+## [ui-43] Li Jiaqi Lipstick Livestream Background
+- category: ui
+- author: @songguoxiansen
+- source: https://x.com/songguoxiansen/status/2047207826913972518?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: ui-mockup, product, cinematic, chinese
+
+**Prompt:**
+
+```
+李佳琦直播间背景，口红矩阵展示墙，暖光氛围灯，文案OMG买它
+```
+
 ## [comparison-05] Wooden Bookshelf Prompt Test
 - category: comparison
 - author: @chetaslua
@@ -1817,4 +2145,951 @@ A dusk shindig  with multiple fake imagination projections all aligned in the 14
 
 ```
 サムアルトマンがメジャーリーガーでバットを構えている。よくあるようなテレビ画面の構図
+```
+
+## [comparison-40] Based on the video content and this current frame, use GPT to generate a YouT...
+- category: comparison
+- author: @chatcutapp
+- source: https://x.com/chatcutapp/status/2047228386117128475?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: ui-mockup, cover, universal
+
+**Prompt:**
+
+```
+Based on the video content and this current frame, use GPT to generate a YouTube thumbnail that fits the video. You can reference the style of the image I gave you, but replace the logo on the right side of AE with theChatCut logo. I'll attach the logo for you.
+```
+
+## [comparison-41] Generate an image of the most significant event of 2020
+- category: comparison
+- author: @Rufus87078959
+- source: https://x.com/Rufus87078959/status/2047211900769878234?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, editorial, universal
+
+**Prompt:**
+
+```
+Generate an image of the most significant event of 2020
+```
+
+## [comparison-42] Edit this image so that total amount changes to 244.5 baht. You can change th...
+- category: comparison
+- author: @elliscrosby
+- source: https://x.com/elliscrosby/status/2047211507596071235?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, product, universal
+
+**Prompt:**
+
+```
+Edit this image so that total amount changes to 244.5 baht. You can change the quantity of each of the stacks of coins until we hit the target total.
+```
+
+## [comparison-43] Generate an image of the most significant event of 2001
+- category: comparison
+- author: @Rufus87078959
+- source: https://x.com/Rufus87078959/status/2047210051216011682?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, editorial, universal
+
+**Prompt:**
+
+```
+Generate an image of the most significant event of 2001
+```
+
+## [comparison-44] Generate an image of the most significant event of 2025.
+- category: comparison
+- author: @Rufus87078959
+- source: https://x.com/Rufus87078959/status/2047207923005227078?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, editorial, universal
+
+**Prompt:**
+
+```
+Generate an image of the most significant event of 2025.
+```
+
+## [comparison-45] Personal Profile Infographic Generator
+- category: comparison
+- author: @andis13
+- source: https://x.com/andis13/status/2047197275525701937?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: comic, illustration, portrait, western
+
+**Prompt:**
+
+```
+Wykorzystaj wszystko, co o mnie wiesz, i stwórz infografikę przedstawiającą mnie. Zrób to w stylu komiksu franko-belgijskiego.
+Idea: @icreatelife
+```
+
+## [comparison-46] 360 Equirectangular Panorama Image
+- category: comparison
+- author: @rs_elwood
+- source: https://x.com/rs_elwood/status/2047194375000932456?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, landscape, wide, japanese
+
+**Prompt:**
+
+```
+360度 equirectangular （正距円筒図法）画像を2:1で生成
+参照画像だと正確な円筒図にならない？もっと試してみないと。
+```
+
+## [comparison-47] Personal Knowledge Infographic Portrait
+- category: comparison
+- author: @aitorwilzig
+- source: https://x.com/aitorwilzig/status/2047190320064925845?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: anime, illustration, portrait, universal
+
+**Prompt:**
+
+```
+Conociendo todo lo que sabes sobre mí, crea una infografía de mí. Haz una imagen en estilo cartoon anime.
+```
+
+## [comparison-48] Research LIME Drug Design and make a detailed infographic about it
+- category: comparison
+- author: @WillSpagnoli
+- source: https://x.com/WillSpagnoli/status/2047172976463040851?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, minimal, universal
+
+**Prompt:**
+
+```
+Research LIME Drug Design and make a detailed infographic about it
+```
+
+## [comparison-49] Douyin Livestream Sales Screenshot
+- category: comparison
+- author: @laogeai
+- source: https://x.com/laogeai/status/2047228458351120625?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: ui-mockup, product, chinese
+
+**Prompt:**
+
+```
+生成一个抖音直播的截图 里面是一个美女在直播，在卖丝袜和内衣，她的在线人数是99996，热度是18+，有个叫小互的大哥，给她刷了一个飞机礼物
+```
+
+## [comparison-50] Social App Match Success Screen
+- category: comparison
+- author: @songguoxiansen
+- source: https://x.com/songguoxiansen/status/2047220490486612450?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: ui-mockup, minimal, universal
+
+**Prompt:**
+
+```
+社交App匹配成功界面，两个用户资料卡碰撞爱心特效
+```
+
+## [comparison-51] Lu Bu Boss Design Sheet
+- category: comparison
+- author: @songguoxiansen
+- source: https://x.com/songguoxiansen/status/2047198090009190441?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, character, character-sheet, cinematic, chinese
+
+**Prompt:**
+
+```
+吕布游戏Boss设定，赤兔马方天画戟，暗黑进化形态双形态对比
+```
+
+## [comparison-52] Nezha Dark Fantasy Novel Cover
+- category: comparison
+- author: @songguoxiansen
+- source: https://x.com/songguoxiansen/status/2047196508270084104?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, cover, character, cinematic, chinese
+
+**Prompt:**
+
+```
+玄幻小说封面，哪吒三头六臂悬浮虚空，火焰莲台底座，暗黑史诗风
+```
+
+## [comparison-53] New Chinese Minimalist Floral Illustration
+- category: comparison
+- author: @liyue_ai
+- source: https://x.com/liyue_ai/status/2047180347448914195?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, minimal, cinematic, dreamy, city, chinese
+
+**Prompt:**
+
+```
+新中式极简东方美学 × 高端商业插画，主题一花一世界，
+极简，克制，空灵，高级商业视觉，超现实东方意境，
+画面干净通透，无灰雾、无脏色，
+
+一朵巨大的荷花作为空间容器，从平静水面自然生长，轻微倾斜，构图优雅留白充足，
+
+低饱和干净粉色，柔和胭脂调，花瓣半透明，轻盈通透，
+哑光低对比，边缘柔化 + 轻微景深，
+
+荷花内部为唯一视觉焦点：发光的3D微缩广州城市，包含：广州塔，珠江新城建筑群，猎德大桥，珠江水岸，少量岭南建筑，
+
+城市超精细结构，真实材质，极高细节清晰度，城市高光是暖金色，城市阴影是冷青蓝，形成冷暖对比，
+
+灯光通透有能量，局部高饱和但不泛滥，城市亮度明显高于荷花，
+
+水面清澈极简平静，仅少量柔和涟漪，弱反射，
+
+背景暖米白宣纸质感，无水墨、无笔触，大面积留白，
+中心有极轻微光晕渐变，整体通透、不灰、不闷，
+
+画面下方一艘极简小船，船上一位红衣渔女，极小比例，
+静立仰望荷花，红色为唯一高纯度点缀，
+
+整体光线通透、干净、有层次，无灰雾、无泛白，
+高端CG商业插画，电影级真实光影，高动态范围，超精细，8K细节，ArtStation 级画质，强化分色，干净调色，青橙对比，暖高光冷暗部，仅城市灯光提亮饱和度，色调柔和通透，光影锐利明亮，无灰雾、无暗沉、无低饱和雾化。
+```
+
+## [comparison-54] Su Daji Ancient-Style Glamour Portrait
+- category: comparison
+- author: @nidiedeba
+- source: https://x.com/nidiedeba/status/2047147223281270878?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, portrait, character, chinese
+
+**Prompt:**
+
+```
+苏妲己古风写真，红色纱衣半透，狐耳若隐若现，媚态撩人
+```
+
+## [comparison-55] Lu Xun Morning Flowers Illustration
+- category: comparison
+- author: @Aurora_62340
+- source: https://x.com/Aurora_62340/status/2047139992355680530?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, character, vintage, chinese
+
+**Prompt:**
+
+```
+结合鲁迅的《朝花夕拾》里的内容，生成一副图片，要求图片背景符合《朝花夕拾》的意境，背景图可以使用蒙版，前景是 鲁迅的全身画像位于图片左侧或右侧
+```
+
+## [comparison-56] Subway Candid Phone Snapshot
+- category: comparison
+- author: @AntCaveClub
+- source: https://x.com/AntCaveClub/status/2047136306485133428?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, portrait, natural-light, chinese
+
+**Prompt:**
+
+```
+地铁上低头看手机的美丽女人，偷拍照片。
+
+能免费试一次 ⬇️
+```
+
+## [comparison-57] China Aerospace Commemorative Stamp Sheet
+- category: comparison
+- author: @songguoxiansen
+- source: https://x.com/songguoxiansen/status/2047129703702802811?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, vintage, chinese
+
+**Prompt:**
+
+```
+中国航天纪念邮票小全张，火箭发射场景，烫金边框工艺
+```
+
+## [comparison-58] Vertical Wuxia Heroine Portrait
+- category: comparison
+- author: @CoderDaMing
+- source: https://x.com/CoderDaMing/status/2047127585256358221?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, character, portrait, cinematic, night, full-body, chinese
+
+**Prompt:**
+
+```
+9:16 竖版，极致武侠风，绝美东方女侠，20岁出头，冷艳锐利丹凤眼，眉宇英气逼人，肤白如玉，长直黑发湿漉漉随狂风剧烈飞舞，几缕发丝贴在脸颊和颈侧，穿着湿透的深黑改良武侠劲装，外披宽袖玄色长袍，衣袍和长袖被风吹得剧烈飘扬翻飞，紧身劲装勾勒身材，腰束软剑带，足踏长靴，右手持一把古剑，剑身散发幽蓝剑气光芒，动态姿势：身体微侧回眸，衣袂猎猎，背景为月夜雨雾笼罩的竹林古道，巨大明月高悬，石板小径，古灯笼，薄雾雨丝，戏剧性冷月光与蓝光剑气结合，湿身水光效果，超强动态感，细腻布料褶皱、头发丝飘动、真实水珠反光，电影级光影，8k，masterpiece, best quality, ultra realistic, cinematic, dramatic atmosphere
+```
+
+## [comparison-59] Realistic Guanyin Portrait from Buddhist Texts
+- category: comparison
+- author: @Zhaoge01
+- source: https://x.com/Zhaoge01/status/2047123570485260753?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, portrait, character, chinese
+
+**Prompt:**
+
+```
+根据佛经对观音菩萨的形象描述，原原本本的还原一张真实的观音菩萨形象照片，皮肤与衣服接近真实，画质iPhone 15 pro
+```
+
+## [comparison-60] Tang Dynasty Chang'an Lantern Festival Panorama
+- category: comparison
+- author: @songguoxiansen
+- source: https://x.com/songguoxiansen/status/2047122441454096527?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, city, night, wide, chinese
+
+**Prompt:**
+
+```
+唐代长安城元宵灯会全景，万盏花灯照亮夜空，工笔重彩长卷
+```
+
+## [comparison-61] Historical Yang Guifei Realistic Portrait
+- category: comparison
+- author: @Zhaoge01
+- source: https://x.com/Zhaoge01/status/2047110776897638568?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, portrait, character, chinese
+
+**Prompt:**
+
+```
+根据真实历史对杨玉环的形象描述，生成一张杨贵妃真实照片，画质为iPhone 15 pro
+```
+
+## [comparison-62] Surreal Japanese Futuristic City Illustration
+- category: comparison
+- author: @Tresmort
+- source: https://x.com/Tresmort/status/2047105322863460496?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, city, cinematic, night, cyberpunk, japanese
+
+**Prompt:**
+
+```
+参考这张图的透视和风格，绘制一张更加精细的超高清插画，表现超现实主义的日式未来都市，要能看清很小的细节，包括街道上的传统文化游行的人，小巷里的黑帮，烟花巷的舞女，疲惫的社畜，楼房的窗户里也有各式各样的人物，学习的学生，吵架的夫妻，玩游戏的宅男，以及更多的发挥细节。讽刺现实拥挤中的无聊，都市繁华下的孤独，无意义的人生中又有一种病态的美感。画面要有极高的审美价值 ，不能因为拼内容而损失美和协调感，比例是9:16
+```
+
+## [comparison-63] Tushan Yaya Fantasy Glamour Portrait
+- category: comparison
+- author: @sdjn_wgc
+- source: https://x.com/sdjn_wgc/status/2046981757325475954?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, portrait, character, chinese
+
+**Prompt:**
+
+```
+狐妖小红娘涂山雅雅写真大片，粉色九尾狐裘紧身裙，媚眼如丝，红唇微张，极致妖媚
+```
+
+## [comparison-64] Douyin Livestream Sales Screenshot
+- category: comparison
+- author: @LVWANGJI_0327
+- source: https://x.com/LVWANGJI_0327/status/2046974302227206525?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: ui-mockup, product, chinese
+
+**Prompt:**
+
+```
+生成一个抖音直播的截图 里面是一个美女在直播，在卖丝袜和内衣，她的在线人数是99996，热度是18+，有个叫小互的大哥，给她刷了一个飞机礼物
+```
+
+## [comparison-65] Eastern Fantasy Female Half-Portrait
+- category: comparison
+- author: @liyue_ai
+- source: https://x.com/liyue_ai/status/2046962895775580442?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, portrait, character, dreamy, backlit, chinese
+
+**Prompt:**
+
+```
+东方幻想风格女性，半身肖像，回眸侧脸，气质空灵优雅，柔和神性美感，细腻五官，微垂眼神，冷白细腻肌肤，淡雅橘粉妆容，金色高光点缀
+
+长发飘动，发丝中融入彩色花朵与光粒（红、蓝、橙、紫），头发具有流动感与空气感
+
+身穿半透明丝绸礼服与披肩，材质轻盈通透，布料随风飘动，表面带有鎏金纹理与闪耀颗粒。
+
+整体光影为暖金色逆光，强边缘光，体积光明显，光粒漂浮，柔光泛光，梦幻氛围
+
+背景干净浅色渐变，带微光与粒子效果，整体氛围空灵、梦境、神圣
+
+风格：高端CG插画，超精细，电影级光影，柔光渲染，8K细节，artstation 热门作品风格
+```
+
+## [comparison-66] Vertical Artistic Portrait of a Young Eastern Woman
+- category: comparison
+- author: @zhiyangzhu22222
+- source: https://x.com/zhiyangzhu22222/status/2046952985562062888?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, editorial, portrait, soft-light, natural-light, chinese
+
+**Prompt:**
+
+```
+9:16 竖向构图，单人女性艺术肖像，年轻东方女生，五官清秀，脸部线条柔和，皮肤自然通透，保留真实肌理，气质安静高级，带一点疏离感和故事感。
+摄影棚风格与自然光融合，柔和侧光，面部有细腻高光，阴影轻柔，整体光线通透不刺眼，带轻微黑雾滤镜效果，微朦胧、微泛光、空气感强。
+背景极简干净，奶油灰、米白、浅卡其或雾感暖灰色墙面，留有大面积负空间，整体画面简洁、有呼吸感。
+模特坐在地面或低台上，一条腿自然弯曲，一条腿放松伸展，身体轻微前倾或侧倾，肩膀不对称，头部轻轻倾斜，动作自然松弛，不刻意摆拍。
+表情平静克制，眼神柔和，略微疏离，带一点若有所思的情绪，嘴唇自然微张或轻闭，状态慵懒、安静、细腻。
+发型为自然蓬松的长发，微凌乱碎发，发丝轻柔，有空气感和层次感，像刚整理过但保留自然随性感。
+妆容为高级淡妆，韩系清透底妆，皮肤柔雾光泽，鼻梁与面颊有自然高光，眉形干净，眼妆淡雅但有神，睫毛纤长，唇色为低饱和玫瑰豆沙色或奶茶裸粉色。
+服装为简约高级风：米白色紧身罗纹针织背心，外搭宽松白衬衫或柔软针织开衫，下装为高腰半裙或简约短裤，布料柔软贴合身形但不过分暴露，呈现自然身体线条与文艺感。
+画面强调细腻质感、柔和色调、轻法式与韩系杂志感结合，真实摄影感，电影级肤色，细节丰富，层次分明，构图克制，高级审美，时尚 编辑人像，柔和的电影感人像，细腻的质感，超高细节，逼真，优雅，精致，高端时尚摄影，含蓄的性感，简洁的构图。
+```
+
+## [comparison-67] Autobots Assembled at Lunar Base
+- category: comparison
+- author: @songguoxiansen
+- source: https://x.com/songguoxiansen/status/2046952548469530716?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, character, character-sheet, cinematic, night
+
+**Prompt:**
+
+```
+图片1：汽车人全员月球基地集结，地球悬于身后星空，赛博坦旗帜飘扬
+
+图片2：霸天虎全员列阵外星战舰甲板，威震天坐于王座俯视全军
+```
+
+## [comparison-68] Naturalist-Style Food Specimen Cross-Section
+- category: comparison
+- author: @GeekCatX
+- source: https://x.com/GeekCatX/status/2046939656244318676?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: illustration, food, editorial, cinematic, close-up, vintage, western
+
+**Prompt:**
+
+```
+一颗/一块/一枚【食物名称】，以博物学大师发现野外标本的方式解剖。
+剖开、展开、固定——如同博物馆的珍贵藏品，
+却以卡拉瓦乔为《国家地理》掌镜时的光线照亮。
+每一个内部结构都以自身的材质真相发光。
+截面锋利得近乎暴力。内部美丽得近乎神圣。
+画面中呈现完整标本：
+一半保持原状，展示【外表面描述：质感/颜色/纹理】；
+另一半剖开至核心，【内部核心结构描述：最重要的1—2个内部视觉特征】清晰可见。
+【补充1—2句该食物最具视觉张力的横截面细节描述】
+背景：纯粹的黑丝绒。
+【食物名称】悬浮其中，如同某件珍贵而危险的事物。
+标注文字紧贴结构边缘，手写感衬线字体，绝不悬空飘浮。
+画面包含以下标注，每处标注三行：第一行结构名称，第二行成分数据，第三行一句人话：
+【结构01名称】
+【成分／数据说明】
+【这个结构在做什么，为什么重要】
+
+【结构02名称】
+【成分／数据说明】
+【这个结构在做什么，为什么重要】
+【结构03名称】
+【成分／数据说明】
+【这个结构在做什么，为什么重要】
+【结构04名称】
+【成分／数据说明】
+【这个结构在做什么，为什么重要】
+【结构05名称】
+【成分／数据说明】
+【这个结构在做什么，为什么重要】
+
+【结构06名称】
+【成分／数据说明】
+【这个结构在做什么，为什么重要】
+省略其他如果有继续保持这个格式
+主标题，左上角，暖象牙白大写字体：
+【食物名称】·解剖
+
+斜体副标题紧随其下：
+【一句揭示这种食物本质的话，不超过15字】
+
+整体气质：奥杜邦博物插画×卡拉瓦乔光影×有史以来最美的科学摄影。
+4K精度，标本照明，极致内部细节。
+没有任何临床感，一切都鲜活。
+写实风格，非示意图，非卡通，非简化图解。
+每一种材质都有真实的物理质感：
+粗糙的、光滑的、湿润的、干燥的、致密的、疏松的。
+```
+
+## [comparison-69] Polaroid Frame Breakout Scene
+- category: comparison
+- author: @MajaDesignJP
+- source: https://x.com/MajaDesignJP/status/2047235632934928765?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, polaroid, portrait, japanese, playful
+
+**Prompt:**
+
+```
+ポラロイド写真の中に人が写っていて、その人がフレームから外に飛び出している画像。日本語が書いてある画像生成して
+
+←下の画像
+GPT Image-2で生成したやつ→
+```
+
+## [comparison-70] 2D Anime Character Real-World Grid Scenes
+- category: comparison
+- author: @seiiiiiiiiiiru
+- source: https://x.com/seiiiiiiiiiiru/status/2047227021156356500?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: anime, character, grid, japanese, playful
+
+**Prompt:**
+
+```
+参照画像の２Dセルアニメキャラクターを使って、リアル世界で色んなことしてるグリッド分割した画像作ってぇ。
+```
+
+## [comparison-71] Poster-to-Trailer Concept Prompt
+- category: comparison
+- author: @os_shim
+- source: https://x.com/os_shim/status/2047130379409400148?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: poster, cinematic, japanese
+
+**Prompt:**
+
+```
+「このポスターを見みて、自分で妄想してトレーラー映像を作ってくれ。」
+```
+
+## [comparison-72] Rubber Duck Boy Live-Action Movie Poster
+- category: comparison
+- author: @mirai_ai2050
+- source: https://x.com/mirai_ai2050/status/2046944941583270341?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: poster, character, cute, playful, japanese, cinematic
+
+**Prompt:**
+
+```
+可愛いラバーダックの男の子「ルヒア(RUHiA)」が日本を目指して大冒険をして日本人女性の「ミライ」と出会うまでの物語。それを実写映画のポスターのようにして。
+
+参照画像入れてないのに女性もミライの雰囲気に似てない？
+```
+
+## [comparison-73] Tomato E-Commerce Product Image Set
+- category: comparison
+- author: @Adam38363368936
+- source: https://x.com/Adam38363368936/status/2047165092253532461?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-image-2-prompts
+- tags: photo, product, food, studio, chinese
+
+**Prompt:**
+
+```
+/gpt-image-2 帮我生成关于西红柿的全套产品电商介绍图片
+
+使用地址
+```
+
+## [anil-portrait-01] Convenience Store Neon Portrait
+- category: portrait
+- author: @BubbleBrain
+- source: https://x.com/BubbleBrain
+- tags: photo, 35mm-film, cinematic, editorial, neon, portrait, night
+
+**Prompt:**
+
+```
+35mm film photography with harsh convenience store fluorescent lighting mixed with colorful neon signs from outside, authentic film grain, high contrast, slight color cast, cinematic street editorial style, intimate medium shot, early 20s woman with ultra-realistic delicate features, seductive almond-shaped eyes with natural double eyelids, high nose bridge, small sharp V-shaped jawline, flawless porcelain skin with cool ivory undertone and visible specular highlights from fluorescent light, subtle skin texture and micro pores, natural dewy makeup with soft flush on cheeks, glossy natural pink lips slightly parted, long dark hair in a messy high ponytail with loose strands falling around face, wearing an oversized white button-up shirt loosely tied at the waist, paired with a tiny black pleated mini skirt, seductive casual leaning pose against the glass door of a 24-hour convenience store at late night, bright cold fluorescent store light from inside mixed with pink and blue neon glow from outside signs, realistic reflections on glass door, blurred convenience store interior in background, authentic 35mm film color grading, no plastic skin, no watermark, no text
+```
+
+## [anil-portrait-02] Cinematic Minimal Portrait
+- category: portrait
+- author: @iam_miharbi
+- source: https://x.com/iam_miharbi
+- tags: photo, cinematic, minimal, portrait, studio, backlit
+
+**Prompt:**
+
+```
+Generate a cinematic minimal portrait of a solitary man standing in an intense orange to red gradient environment, strong silhouette lighting, deep shadow contrast, reflective glossy floor, symmetrical composition, minimal
+```
+
+## [anil-portrait-05] Luxury Glam Beauty Portrait
+- category: portrait
+- author: @patrickassale
+- source: https://x.com/patrickassale
+- tags: photo, editorial, portrait, natural-light, western
+
+**Prompt:**
+
+```
+Luxury Glam Beauty Portrait: Beautiful Black woman, youthful spirit, creamy vanilla, silk press, mahogany red, subtle confidence, textured fabric, sapphire blue, minimal jewelry, beachside breeze, lens flare effect, nostalgic, cinematic lens, symmetrical composition, soft focus, high fashion photography, monochromatic, dewy finish, mysterious tension, layered elements
+```
+
+## [anil-portrait-06] Mirror Selfie Bedroom Portrait
+- category: portrait
+- author: @Shinning1010
+- source: https://x.com/Shinning1010
+- tags: photo, portrait, cinematic, golden-hour, natural-light, moody
+
+**Prompt:**
+
+```
+A stunning 18-year-old woman with a youthful, pure face and realistic skin texture, sitting on a cozy, slightly messy bed in her bedroom. She is taking a mirror selfie with a smartphone, capturing a natural and intimate moment. Wearing casual gray loungewear and neat white crew socks. Soft natural light (golden hour) streams in from a side window, creating a warm, moody, and cinematic atmosphere. 35mm lens, sharp focus on the subject in the mirror, depth of field with a beautifully blurred background (bokeh). Photorealistic, 8K, high resolution, studio quality, masterpiece. Aspect Ratio: 3:4.
+```
+
+## [anil-portrait-09] Sam Altman Skatepark Snapshot
+- category: portrait
+- author: @Malek1173989
+- source: https://x.com/Malek1173989
+- tags: photo, portrait, natural-light, universal
+
+**Prompt:**
+
+```
+Sam Altman on a skateboard at a skatepark with no people.
+```
+
+## [anil-portrait-10] RAW iPhone Quality — Subway Station
+- category: portrait
+- author: @WolfRiccardo
+- source: https://x.com/WolfRiccardo
+- tags: photo, portrait, moody, natural-light, western
+
+**Prompt:**
+
+```
+Create a completely RAW quality, unprocessed, unedited image with full iPhone camera quality. A subway station in USA, a momentary blur. The subway is in motion. In front of the subway, there is an elderly woman and man.
+```
+
+## [anil-poster-03] Futuristic Mandala Illustration
+- category: poster
+- author: @4WEB1
+- source: https://x.com/4WEB1
+- tags: illustration, cyberpunk, neon, minimal, universal
+
+**Prompt:**
+
+```
+A near-future sci-fi version of a mandala — intricate geometric patterns mixed with holographic and cyberpunk aesthetics, glowing neon lines, deep space background, ultra-detailed symmetrical design
+```
+
+## [anil-poster-04] Surreal Koi Nebula Illustration
+- category: poster
+- author: @liyue_ai
+- source: https://x.com/liyue_ai
+- tags: illustration, dreamy, animal, universal
+
+**Prompt:**
+
+```
+A surrealist digital illustration with a low-angle upward perspective. A giant colorful koi fish swims through a dreamlike nebula, surrounded by vivid star clouds and bubbles. In the center of the frame stands a tiny human figure, back to the viewer, calmly gazing up at the massive koi looming overhead. Strong contrast in scale, ethereal and dreamlike atmosphere. 9:16 ratio
+```
+
+## [anil-poster-05] Dreamy Watercolor Editorial Illustration
+- category: poster
+- author: @hmontilla_
+- source: https://x.com/hmontilla_
+- tags: illustration, dreamy, editorial, soft-light, minimal, universal
+
+**Prompt:**
+
+```
+Watercolor illustration in a dreamy style of [subject], with light impressionist aesthetic, loose brushstrokes and translucent washes in tones of [color1] and [color2]. Soft blur over cold-pressed paper texture, delicate lighting, clean composition, minimalist approach, sense of calm, lightness and ephemeral beauty, high quality, editorial style.
+```
+
+## [anil-poster-06] Science Encyclopedia Vertical Poster
+- category: poster
+- author: @pfanis
+- source: https://x.com/pfanis
+- tags: illustration, minimal, poster, universal
+
+**Prompt:**
+
+```
+Generate a high-quality vertical science popularization encyclopedia image based on [Theme].
+```
+
+## [anil-poster-07] Epic Silhouette World Poster
+- category: poster
+- author: @Ghhhh3owi
+- source: https://x.com/Ghhhh3owi
+- tags: poster, illustration, character, dreamy, cinematic, universal
+
+**Prompt:**
+
+```
+A collectible epic poster featuring a character's side-profile silhouette. Inside the silhouette grows a complete world and iconic scenes. Overall style: cinematic poster meets dreamlike watercolor illustration. Quiet, grand, sacred, nostalgic. Paper grain, light haze, dry-brush strokes, premium negative space.
+```
+
+## [anil-poster-08] Summer Citrus Soda Ad
+- category: poster
+- author: @old_pgmrs_will
+- source: https://x.com/old_pgmrs_will
+- tags: photo, product, studio, poster, western
+
+**Prompt:**
+
+```
+Product advertising photo, seasonal summer product, carbonated beverage, name="Summer Citrus SODA", shape=500ml plastic bottle, research 2025 high-CTR drink ad designs and generate accordingly, aspect ratio 3:4
+```
+
+## [anil-game-01] Hitman-Style In-Game Screenshot
+- category: game
+- author: @flowersslop
+- source: https://x.com/flowersslop
+- tags: 3d-render, character, universal
+
+**Prompt:**
+
+```
+A Hitman level where you are in the OpenAI HQ and your mission is to steal GPT-6 without getting caught
+```
+
+## [anil-game-03] Zelda: Tears of the Kingdom Scene
+- category: game
+- author: @marmaduke091
+- source: https://x.com/marmaduke091
+- tags: 3d-render, character, japanese, landscape
+
+**Prompt:**
+
+```
+In the game Zelda TOTK, Link is in a custom e531 series train he built himself
+```
+
+## [anil-game-05] Black Myth: Wukong Battle Scene
+- category: game
+- author: @unknown
+- source: 
+- tags: 3d-render, character, chinese, cinematic
+
+**Prompt:**
+
+```
+Generate a Black Myth: Wukong game scene where Wukong is knocked away by Erlang Shen
+```
+
+## [anil-game-07] Convenience Store Night Scene — Ultra Realistic
+- category: game
+- author: @unknown
+- source: 
+- tags: photo, cinematic, night, city, natural-light, neon, universal
+
+**Prompt:**
+
+```
+Create an ultra-realistic urban street group photo at a convenience store entrance at 10 PM on a summer night. 3-4 young people briefly chatting at the entrance, someone holding drinks, someone sitting on plastic outdoor chairs, someone standing looking at their phone. Bright white light streaming through the glass doors and windows, warm yellow street lights and distant car headlights outside. Characters in everyday clothes: T-shirts, shirts, shorts, jeans, sneakers. No influencer styling. Faces and postures must look like real pedestrians, not overly polished. Environment must include real convenience store elements: freezer stickers, promotional posters, trash cans, entrance mats, glass reflections, shared bikes on roadside. The image should look like an authentic life slice captured by a photographer in the city.
+```
+
+## [anil-ui-01] One-Prompt UI Design System
+- category: ui
+- author: @austinit
+- source: https://x.com/austinit
+- tags: ui-mockup, minimal, universal
+
+**Prompt:**
+
+```
+Generate a complete UI design system for me in [style], including web pages, mobile screens, cards, controls, buttons, and other components
+```
+
+## [anil-ui-03] TikTok Live Stream Screenshot
+- category: ui
+- author: @unknown
+- source: 
+- tags: ui-mockup, portrait, universal
+
+**Prompt:**
+
+```
+Generate a realistic screenshot of a TikTok live stream featuring a content creator streaming to an active audience. Show viewer count, chat messages, reaction icons, and all standard live stream UI elements.
+```
+
+## [anil-ui-05] Historical Social Media Feed
+- category: ui
+- author: @Panda20230902
+- source: https://x.com/Panda20230902
+- tags: ui-mockup, chinese, playful, vintage
+
+**Prompt:**
+
+```
+"Song Dynasty People's Moments" / "SONG DYNASTY SOCIAL MEDIA FEED" — ancient and modern time-travel humor fusion interface. Simulate a mobile social media app, but all content is from the Song Dynasty. Avatar is a portrait of a Song Dynasty scholar. Username "Su Dongpo SuShi_Official". Post: "Just arrived in Huangzhou, demoted but feeling okay. Made Dongpo pork myself today, tastes amazing, recipe attached:" The attached image is a Gongbi-style close-up of Dongpo pork. Likes: "Huang Tingjian, Qin Guan, Fo Yin and 126 others". Comments: "Wang Anshi: Hehe" "Sima Guang: Still the same taste". Like icon replaced with Song Dynasty pattern. Status bar: "Great Song Mobile 5G" and "Third Year of Yuanfeng". Color scheme: dark mode + elegant Song Dynasty tones.
+```
+
+## [anil-ui-06] E-Commerce App Homepage
+- category: ui
+- author: @unknown
+- source: 
+- tags: ui-mockup, product, minimal, chinese
+
+**Prompt:**
+
+```
+Generate a high-fidelity mobile e-commerce app homepage screenshot. Extremely realistic interface with complete mobile app UI logic and commercial design sense. Top: status bar with time 9:41, 5G signal, battery icon. Search box area below. Main banner for a big sale promotion. 10-grid function area with icons. Below: flash sale module with countdown timer and product cards. Bottom: double-column product waterfall with at least 6 product cards, each with product image, title, price, monthly sales, shop name, rating. Bottom fixed Tab Bar. All text clear and readable, unified icons, realistic white space, card shadows, rounded corners. Must look like an authentic e-commerce app screenshot, not concept art.
+```
+
+## [anil-ui-07] Music Player Interface
+- category: ui
+- author: @unknown
+- source: 
+- tags: ui-mockup, minimal, moody, universal
+
+**Prompt:**
+
+```
+Create a high-fidelity music streaming app player interface screenshot, mobile portrait orientation, refined dark mode visuals. Background: album cover blurred diffused color. Center: large square album cover with subtle shadow and rounded corners. Top status bar. Navigation bar with back arrow and "Now Playing" title. Song name, artist, and album shown. Playback progress bar with current and total time. Control buttons: shuffle, previous, play/pause, next, repeat. Scrolling lyrics area with current line highlighted. Bottom: like, comment, download, add to playlist, share buttons. Overall must look like a directly publishable product interface.
+```
+
+## [anil-ui-08] Momotaro Explainer Slide
+- category: ui
+- author: @yammamon
+- source: https://x.com/yammamon
+- tags: ui-mockup, japanese, illustration, minimal
+
+**Prompt:**
+
+```
+Create an explainer slide presentation page for the Momotaro story, in a clean modern presentation style with clear visual hierarchy, icons, and infographic elements
+```
+
+## [anil-character-01] Anime Snapshot Conversion
+- category: character
+- author: @Thereallo1026
+- source: https://x.com/Thereallo1026
+- tags: anime, character, japanese
+
+**Prompt:**
+
+```
+Show me the attached image as a snapshot from an actual anime
+```
+
+## [anil-character-02] Official Character Reference Sheet
+- category: character
+- author: @MANISH1027512
+- source: https://x.com/MANISH1027512
+- tags: illustration, character, character-sheet, universal
+
+**Prompt:**
+
+```
+Based on this character and background, please create a character reference sheet similar to official design materials.
+- Include three-view drawings: front, side, and back
+- Add variations of the character's facial expressions
+- Break down and display detailed parts of the clothing and equipment
+- Add a color palette
+- Include a brief explanation of the worldview setting
+- Overall, use an organized layout (white background, illustration style)
+High resolution, professional concept art style
+```
+
+## [anil-character-03] Persona 5-Style Character Reference Card
+- category: character
+- author: @iamrednightS
+- source: https://x.com/iamrednightS
+- tags: illustration, character, character-sheet, anime, japanese
+
+**Prompt:**
+
+```
+Based on this character and background, create a character reference card in the style of Persona 5 setting materials.
+- Includes three-view drawings: front, side, and back
+- Add character facial expression variations
+- Break down and display detailed parts of clothing and equipment
+- Add a color palette
+- Include a brief worldview description
+- Overall use an organized layout (white background, illustration style), high resolution, professional concept art style
+```
+
+## [anil-character-04] 16-Panel Anime Expression Grid
+- category: character
+- author: @unknown
+- source: 
+- tags: anime, character, grid, character-sheet, cute, japanese
+
+**Prompt:**
+
+```
+Create a 16-panel expression grid of a silver-haired, blue-eyed anime girl. Her face shape, hairstyle, and clothing must remain highly consistent across all panels. The 16 expressions should include: happy, sad, angry, surprised, shy, speechless, evil grin, contemplative, curious, proud, wronged, disdainful, confused, scared, crying, and a heart expression.
+```
+
+## [anil-character-05] Gal Game Character Introduction Page
+- category: character
+- author: @09lyco
+- source: https://x.com/09lyco
+- tags: ui-mockup, character, anime, japanese
+
+**Prompt:**
+
+```
+Using this chibi illustration and standing portrait, create a character introduction page that looks like a real website page — specifically a high-quality galge (visual novel) character introduction page. Should include: facial expression variations, a CG illustration, a chibi version, and the following info:
+
+Name: [name here]
+Image color: [color here]
+Height: [height] cm
+Weight: [weight] kg
+Catchphrase: "[quote here]"
+```
+
+## [anil-editing-01] Pet Brand Collaboration Poster
+- category: editing
+- author: @unknown
+- source: 
+- tags: poster, product, playful, animal, western
+
+**Prompt:**
+
+```
+Theme: "[Pet name] X KFC" collaboration poster. Generate a collaboration poster featuring the same pet (absolutely consistent in appearance and coloring) with KFC brand identity (red-white color scheme, classic logo, restaurant scenes). Have the pet wear a KFC employee uniform and hat, standing at the counter, selling fried chicken, burgers, and meals, interacting with chicken buckets, fries, soda, and other elements. Style should be lively and fun with a commercial collaboration feel, suitable for online promotion and event posters.
+```
+
+## [anil-editing-02] Comic Page Colorization & Translation
+- category: editing
+- author: @unknown
+- source: 
+- tags: comic, illustration, universal
+
+**Prompt:**
+
+```
+Colorize this comic page and translate it into English, placing the translated text in the original speech bubble positions while maintaining the composition and image details consistently
+```
+
+## [anil-editing-03] Movie Collage — Single Output
+- category: editing
+- author: @chetaslua
+- source: https://x.com/chetaslua
+- tags: photo, grid, cinematic, western
+
+**Prompt:**
+
+```
+Entire Superman movie image collage, one shot, combined in a single output image
+```
+
+## [anil-infographic-01] Chinese Tea Drink Product Launch Poster
+- category: infographic
+- author: @unknown
+- source: 
+- tags: poster, chinese, minimal, product, editorial
+
+**Prompt:**
+
+```
+Design a 3:4 vertical poster for a new artisan tea drink launch. Brand name: "Mountain River Tea". Style: New Chinese aesthetic, light luxury, restrained. Colors: dark green, off-white, gold. Incorporate rice paper texture, negative space, elegant landscapes, modern layout design. Main subject: a visually appealing cold brew tea with tea leaves, citrus, ice cubes, and gold foil elements. The poster must accurately display this text hierarchy: brand name, product name, series name, launch tagline, limited-time price (medium and large sizes), in-store promotions, flavor descriptors, campaign dates, and QR code section. Requirements: Clear promotional hierarchy while maintaining sophistication, not cheap e-commerce style. Focus on small text, numbers, prices, info modules, and Chinese font aesthetics.
+```
+
+## [anil-infographic-02] Coffee Journey Infographic
+- category: infographic
+- author: @unknown
+- source: 
+- tags: illustration, minimal, editorial, food, universal
+
+**Prompt:**
+
+```
+Infographic poster themed "How a Cup of Coffee Reaches You". Style: High-end information design with educational and commercial visual appeal, clear layout with path arrows, data boxes, icons, simple illustrations, and modular cards. Color scheme: coffee brown, milk white, ink black, copper accents. Must include: 01 Planting (elevation 1200–2200m, temperature 18–24°C, harvest season), 02 Processing (sun-dried, washed, honey process), 03 Roasting (light = brighter, medium = balanced, dark = richer), 04 Grinding (pour-over = coarse, espresso = fine, cold brew = medium-coarse), 05 Extraction (ratio, temperature, time all affect flavor), flavor keywords (floral/citrus/nutty/caramel/chocolate/smoky). Must look like a high-quality display board, not a classroom slide.
+```
+
+## [anil-infographic-03] Character Relationship Diagram
+- category: infographic
+- author: @MrLarus
+- source: https://x.com/MrLarus
+- tags: illustration, character, minimal, universal
+
+**Prompt:**
+
+```
+Please generate a key character relationship diagram for "[Work Title]" — a visually compelling, design-forward relationship map poster showing all major characters, their relationships, and key plot connections.
+```
+
+## [anil-infographic-05] High-End Skincare Product Poster
+- category: infographic
+- author: @unknown
+- source: 
+- tags: photo, product, studio, editorial, minimal, chinese
+
+**Prompt:**
+
+```
+High-end skincare e-commerce hero poster for "Clarifying Stabilizing Essence". Style: Clean, light luxury, strong scientific skincare feel. Center: a semi-transparent frosted glass essence bottle with golden liquid and water droplet reflections. Background: off-white to warm gray gradient with liquid flow and microscopic molecular structure decorations. Must include clearly readable copy with: product name, tagline (barrier repair, soothe redness, radiant skin), formula generation, key ingredients (ceramide, panthenol B5, centella extract, micro-liposomes), suitable skin types (sensitive, sleep-deprived, seasonal-instability skin), limited-time price, and gift bundle details. Fine print: "Individual results may vary, use consistently." Overall must be high-end, not tacky.
+```
+
+## [anil-infographic-06] Extreme Perspective Typography Poster
+- category: infographic
+- author: @xpg0970
+- source: https://x.com/xpg0970
+- tags: photo, cinematic, poster, minimal, universal
+
+**Prompt:**
+
+```
+Scene: Side view of a cross-sea bridge, dramatic cinematic angle. Giant bold sans-serif text "[text]" painted onto the surface of the bridge, progressively foreshortened from near to far end, letterforms conforming to surface curvature, surface-integrated not floating. Text partially occluded by foreground elements, creating depth-layering effect. Oversized bright yellow + sharp orange outline, extreme perspective distortion aligned to vanishing point. Cinematic lighting, motion blur, poster-grade dynamic integrated typography, modern advertising aesthetics.
 ```
